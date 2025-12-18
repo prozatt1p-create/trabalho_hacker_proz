@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6f8;
+    color: #1f2933;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+}
+
+.header p {
+    opacity: 0.9;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+/* INTRO */
+.intro {
+    text-align: center;
+}
+
+.intro img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 16px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 12px 0;
+}
+
+.card span {
+    margin-top: auto;
+    font-size: 0.85rem;
+    color: #475569;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    background: #0f172a;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+/* DEFENSE */
+.defense ul {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+}
+
+.defense li {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0,0,0,.05);
+}
+
+/* FOOTER */
+
+.tools {
+    margin-top: 60px;
+}
+
+.tools h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.tool-card {
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tool-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.tool-card h3 {
+    padding: 15px 20px 5px;
+    color: #0f172a;
+}
+
+.tool-card p {
+    padding: 0 20px;
+    margin: 6px 0;
+    font-size: 0.95rem;
+}
+
+.tool-card p:last-child {
+    padding-bottom: 20px;
+}
+
+.tool-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 30px rgba(0,0,0,0.12);
+}
+.defense {
+    margin: 50px auto;
+    padding: 0 20px;
+    max-width: 1200px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.defense h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #0f172a;
+}
+
+.defense-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+}
+
+.defense-table thead {
+    background-color: #0f172a;
+    color: #fff;
+}
+
+.defense-table th,
+.defense-table td {
+    padding: 16px 20px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.defense-table th {
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.defense-table tbody tr {
+    border-bottom: 1px solid #e2e8f0;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.defense-table tbody tr:nth-child(even) {
+    background-color: #f8fafc;
+}
+
+.defense-table tbody tr:hover {
+    background-color: #e2e8f0;
+    transform: translateY(-2px);
+}
+
+.defense-table td p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.defense-table td strong {
+    color: #1e40af;
+}
+
+.defense-table td:first-child {
+    font-weight: 600;
+    color: #0f172a;
+    width: 180px;
+}
+
+.defense-table td:nth-child(2) {
+    color: #334155;
+}
+
+.defense-table td:nth-child(3) {
+    color: #475569;
+    font-style: italic;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px)  
+    .defense-table thead {
+        display: none;
+    }
+
+    .defense-table,
+    .defense-table tbody,
+    .defense-table tr,
+    .defense-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .defense-table tr {
+        margin-bottom: 20px;
+        border-bottom: 2px solid #e5e7eb;
+        padding-bottom: 10px;
+    }
+
+    .defense-table td {
+        padding-left: 50%;
+        position: relative;
+        text-align: left;
+    }
+
+    .defense-table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 16px;
+        font-weight: 600;
+        color: #0f172a;
+        white-space: nowrap;
+    }
+
+    .defense-table td:first-child {
+        padding-left: 16px;
+    }
+    /* CASO REAL: VAZAMENTO DA EQUIFAX */
+.case-content {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    line-height: 1.7;
+}
+
+.case-content h1,
+.case-content h2 {
+    color: #0f172a;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.case-content h1 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.case-content h2 {
+    font-size: 1.5rem;
+    margin-top: 25px;
+}
+
+.case-content p {
+    color: #334155;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.case-content strong {
+    color: #1e40af;
+}
+
+@media (max-width: 768px) {
+    .case-content {
+        padding: 15px;
+    }
+
+    .case-content h1 {
+        font-size: 1.75rem;
+    }
+
+    .case-content h2 {
+        font-size: 1.3rem;
+    }
+
+    .case-content p {
+        font-size: 0.95rem;
+    }
+}
